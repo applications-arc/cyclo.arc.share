@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="robots" content="index, follow" />
+  <meta name="description" content="Politique de confidentialité de l'application mobile cyclo ARC — pistes cyclables de l'Agglomération de la Région de Compiègne." />
+  <title>Politique de confidentialité — cyclo ARC</title>
+  <style>
+    :root {
+      --primary: #1E5631;
+      --primary-soft: #D8E8DD;
+      --secondary: #2A9D8F;
+      --text: #2A3439;
+      --muted: #5B6770;
+      --bg: #FAFBF8;
+      --surface: #FFFFFF;
+      --border: #E5E9E4;
+    }
+    * { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--text);
+      background: var(--bg);
+    }
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 32px 20px 80px;
+    }
+    header {
+      border-bottom: 2px solid var(--primary-soft);
+      padding-bottom: 24px;
+      margin-bottom: 32px;
+    }
+    h1 {
+      color: var(--primary);
+      font-size: 28px;
+      margin: 0 0 8px;
+      letter-spacing: -0.5px;
+    }
+    .subtitle {
+      color: var(--muted);
+      font-size: 14px;
+      margin: 0;
+    }
+    h2 {
+      color: var(--primary);
+      font-size: 20px;
+      margin: 36px 0 12px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--border);
+    }
+    h3 {
+      color: var(--text);
+      font-size: 16px;
+      margin: 20px 0 8px;
+    }
+    p, ul, ol { margin: 0 0 12px; }
+    ul, ol { padding-left: 22px; }
+    li { margin-bottom: 6px; }
+    a {
+      color: var(--secondary);
+      text-decoration: none;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.15s ease;
+    }
+    a:hover { border-bottom-color: var(--secondary); }
+    code {
+      font-family: "SF Mono", Menlo, Consolas, monospace;
+      font-size: 0.92em;
+      background: var(--primary-soft);
+      color: var(--primary);
+      padding: 1px 6px;
+      border-radius: 4px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px 22px;
+      margin: 16px 0;
+    }
+    .card-highlight {
+      border-color: var(--primary-soft);
+      background: linear-gradient(180deg, #F5FAF6 0%, #FFFFFF 100%);
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: 14px;
+    }
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border-bottom: 1px solid var(--border);
+      vertical-align: top;
+    }
+    th {
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-weight: 600;
+      font-size: 13px;
+      letter-spacing: 0.3px;
+      text-transform: uppercase;
+    }
+    .badge {
+      display: inline-block;
+      padding: 2px 10px;
+      background: var(--primary-soft);
+      color: var(--primary);
+      border-radius: 12px;
+      font-size: 12px;
+      font-weight: 600;
+    }
+    footer {
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      text-align: center;
+    }
+    @media (max-width: 540px) {
+      .wrap { padding: 24px 16px 60px; }
+      h1 { font-size: 24px; }
+      h2 { font-size: 18px; }
+      body { font-size: 15px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>Politique de confidentialité</h1>
+      <p class="subtitle">
+        Application mobile <strong>cyclo ARC</strong> (<code>com.cycloarc.cycloarc</code>)
+        &middot; Version 1.0.0 &middot; Dernière mise à jour : 22 mai 2026
+      </p>
+    </header>
+
+    <div class="card card-highlight">
+      <p style="margin: 0;">
+        <strong>En résumé :</strong> cyclo ARC ne collecte aucune donnée personnelle.
+        Aucun compte, aucune publicité, aucun pistage, aucune télémétrie.
+        Vos favoris, votre historique de sorties et vos traces GPS sont stockés
+        <strong>localement sur votre appareil</strong> et ne quittent jamais celui-ci.
+        Désinstaller l'application efface toutes ces données.
+      </p>
+    </div>
+
+    <h2>1. Qui est responsable du traitement&nbsp;?</h2>
+    <p>
+      L'application cyclo ARC est éditée à titre non commercial. Pour toute
+      question relative à cette politique, vous pouvez écrire à&nbsp;:
+      <a href="mailto:cycloarc@cycloarc.com">cycloarc@cycloarc.com</a>.
+    </p>
+
+    <h2>2. Quelles données sont concernées&nbsp;?</h2>
+    <p>
+      L'application accède à certaines données pour fonctionner, mais
+      <strong>ne les transmet pas à un serveur tiers</strong>. Le détail&nbsp;:
+    </p>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Donnée</th>
+          <th>Quand</th>
+          <th>Où elle va</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Position GPS (latitude, longitude, cap, vitesse)</td>
+          <td>Uniquement lorsqu'une sortie est démarrée depuis l'écran de navigation</td>
+          <td>Traitée en mémoire vive sur l'appareil pour afficher le curseur et calculer la trace. Enregistrée localement à la fin de la sortie si vous choisissez de la sauvegarder.</td>
+        </tr>
+        <tr>
+          <td>Favoris (itinéraires marqués)</td>
+          <td>Lorsque vous touchez le bouton cœur</td>
+          <td>Mémoire interne de l'appareil (préférences locales).</td>
+        </tr>
+        <tr>
+          <td>Historique des sorties</td>
+          <td>À l'enregistrement d'une sortie (distance, durée, vitesses, trace GPS)</td>
+          <td>Mémoire interne de l'appareil (préférences locales).</td>
+        </tr>
+        <tr>
+          <td>Adresse IP</td>
+          <td>Lors du téléchargement des tuiles de carte</td>
+          <td>Serveurs OpenStreetMap (cf. section 5).</td>
+        </tr>
+      </tbody>
+    </table>
+
+    <p>
+      <strong>L'application ne collecte pas&nbsp;:</strong> identifiant publicitaire,
+      adresse e-mail, numéro de téléphone, identifiant d'appareil, contacts,
+      photos, historique de navigation web, données de santé, ni toute autre
+      donnée non listée ci-dessus.
+    </p>
+
+    <h2>3. Pourquoi ces accès sont-ils demandés&nbsp;?</h2>
+
+    <h3>Localisation précise</h3>
+    <p>
+      Nécessaire pour le mode navigation&nbsp;: afficher votre position sur la
+      carte, suivre votre progression sur l'itinéraire, calculer la distance
+      parcourue, la vitesse instantanée et la durée. La localisation
+      <strong>n'est lue que pendant qu'une sortie est en cours</strong>.
+      L'application ne suit pas votre position en arrière-plan.
+    </p>
+
+    <h3>Maintien de l'écran allumé (<code>WAKE_LOCK</code>)</h3>
+    <p>
+      Pendant une sortie de navigation, l'application empêche votre écran de
+      s'éteindre pour que vous puissiez consulter la carte sans déverrouiller
+      votre téléphone toutes les minutes. Désactivé dès que vous quittez le
+      mode navigation.
+    </p>
+
+    <h3>Accès Internet</h3>
+    <p>
+      Uniquement pour télécharger les fonds de carte OpenStreetMap. Les fonds
+      sont mis en cache localement par votre système, ce qui permet à
+      l'application de fonctionner hors-ligne dans les zones déjà visitées.
+      Aucune autre requête réseau n'est émise par l'application.
+    </p>
+
+    <h2>4. Où sont stockées vos données&nbsp;?</h2>
+    <p>
+      Toutes les données générées par l'application
+      (favoris, historique, traces GPS, notes) sont écrites dans la zone de
+      stockage privée de l'application sur votre appareil
+      (<em>SharedPreferences</em> Android). Elles&nbsp;:
+    </p>
+    <ul>
+      <li>ne sont accessibles à aucune autre application&nbsp;;</li>
+      <li>ne sont envoyées sur aucun serveur distant&nbsp;;</li>
+      <li>ne sont pas chiffrées au repos par cyclo ARC (le chiffrement éventuel dépend des protections natives de votre appareil)&nbsp;;</li>
+      <li>sont conservées tant que l'application est installée.</li>
+    </ul>
+    <p>
+      <strong>Pour tout effacer en une fois&nbsp;:</strong> désinstallez
+      l'application. Aucune copie ne subsiste.
+    </p>
+    <p>
+      Si l'option «&nbsp;Sauvegarde&nbsp;» d'Android est activée sur votre
+      téléphone (Google One Backup), il est possible que ces préférences soient
+      sauvegardées dans votre Drive personnel par le système d'exploitation,
+      indépendamment de notre application. Vous pouvez désactiver cette
+      sauvegarde dans les paramètres système d'Android.
+    </p>
+
+    <h2>5. Services tiers</h2>
+    <p>
+      cyclo ARC n'utilise <strong>qu'un seul</strong> service tiers&nbsp;:
+    </p>
+    <div class="card">
+      <p style="margin: 0 0 8px;"><span class="badge">OpenStreetMap</span></p>
+      <p style="margin: 0;">
+        Les fonds de carte sont récupérés sur les serveurs publics du projet
+        OpenStreetMap (tile servers). Lors de ces requêtes,
+        l'<strong>adresse IP</strong> et le <strong>User-Agent</strong>
+        de votre appareil sont transmis à ces serveurs, comme pour toute
+        visite d'un site web. Aucune donnée applicative n'est ajoutée à ces
+        requêtes. Politique de confidentialité OpenStreetMap&nbsp;:
+        <a href="https://wiki.osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener">wiki.osmfoundation.org/wiki/Privacy_Policy</a>.
+      </p>
+    </div>
+    <p>
+      Aucun SDK publicitaire, aucun outil d'analytics (Google Analytics,
+      Firebase, Mixpanel, etc.), aucun service de crash reporting
+      n'est intégré dans l'application.
+    </p>
+
+    <h2>6. Vos droits (RGPD)</h2>
+    <p>
+      Parce qu'aucune donnée personnelle n'est centralisée ni transmise hors
+      de votre appareil, l'exercice des droits RGPD se fait directement depuis
+      votre téléphone&nbsp;:
+    </p>
+    <ul>
+      <li><strong>Droit d'accès et de portabilité&nbsp;:</strong> vos données sont consultables dans les écrans Favoris, Historique et Détail d'une sortie.</li>
+      <li><strong>Droit de rectification&nbsp;:</strong> les notes peuvent être modifiées en éditant la sortie ; le favori peut être supprimé puis recréé.</li>
+      <li><strong>Droit d'effacement&nbsp;:</strong> supprimez un favori pour effacer également les sorties associées, ou désinstallez l'application pour tout effacer.</li>
+      <li><strong>Droit d'opposition&nbsp;:</strong> n'utilisez pas le mode navigation pour empêcher toute lecture de votre position.</li>
+    </ul>
+    <p>
+      En cas de désaccord avec cette politique, vous pouvez en outre
+      introduire une réclamation auprès de la
+      <a href="https://www.cnil.fr/" target="_blank" rel="noopener">CNIL</a>.
+    </p>
+
+    <h2>7. Enfants</h2>
+    <p>
+      L'application est tout public mais n'est pas spécifiquement destinée aux
+      enfants de moins de 13 ans et ne contient aucune fonctionnalité qui leur
+      serait dédiée. Aucune donnée d'enfant n'est collectée sciemment.
+    </p>
+
+    <h2>8. Modifications de cette politique</h2>
+    <p>
+      Cette politique peut être mise à jour pour refléter des évolutions
+      techniques ou réglementaires. La date affichée en haut de page indique
+      la dernière révision. Les modifications substantielles seront annoncées
+      dans la description de la mise à jour publiée sur Google Play.
+    </p>
+
+    <h2>9. Contact</h2>
+    <p>
+      Pour toute question, demande d'accès, ou signalement&nbsp;:
+      <a href="mailto:cycloarc@cycloarc.com">cycloarc@cycloarc.com</a>.
+    </p>
+
+    <footer>
+      cyclo ARC &middot; Application mobile à but non commercial &middot; Sources&nbsp;:
+      <a href="https://github.com/tcharrier/CycloARC" target="_blank" rel="noopener">github.com/tcharrier/CycloARC</a>
+    </footer>
+  </div>
+</body>
+</html>
